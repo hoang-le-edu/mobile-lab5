@@ -1,0 +1,37 @@
+<resources>
+    <string name="app_name">Lab5 - Animation</string>
+    
+    <!-- Menu Main -->
+    <string name="menu_title">LAB 5 - ANIMATION</string>
+    <string name="lab1_title">Bài 1 + 2 + 3: Animation &amp; Transition</string>
+    <string name="lab2_title">Bài 2: Custom Animation</string>
+    <string name="lab3_title">Bài 3: Activity Transition Animation</string>
+    <string name="lab4_title">Bài 4: ViewPager2 với Fragments</string>
+    
+    <!-- Lab 1 Strings -->
+    <string name="from_xml">From XML</string>
+    <string name="from_code">From CODE</string>
+    <string name="fade_in">Fade In</string>
+    <string name="fade_out">Fade Out</string>
+    <string name="blink">Blink</string>
+    <string name="zoom_in">Zoom In</string>
+    <string name="zoom_out">Zoom Out</string>
+    <string name="rotate">Rotate</string>
+    <string name="move">Move</string>
+    <string name="slide_up">Slide Up</string>
+    <string name="bounce">Bounce</string>
+    <string name="combine">Combine</string>
+    
+    <!-- New Activity Strings -->
+    <string name="new_activity_title">New Activity</string>
+    <string name="back_button">BACK</string>
+    
+    <!-- Lab 4 - ViewPager2 Strings -->
+    <string name="lab4_app_title">ViewPager2Example</string>
+    <string name="elizabeth_name">Elizabeth Johnson</string>
+    <string name="elizabeth_position">Position: Project Manager</string>
+    <string name="elizabeth_email">Email: elizabethjohnson@example.com</string>
+    <string name="catherine_name">Catherine Johnson</string>
+    <string name="catherine_position">Position: President of Sales</string>
+    <string name="catherine_email">Email: catherinejohnson@example.com</string>
+</resources>

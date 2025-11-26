@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+    
+    <!-- Purple Toolbar -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:background="#7B1FA2"
+        android:paddingLeft="16dp"
+        android:paddingRight="16dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+        
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/lab4_app_title"
+            android:textColor="@color/white"
+            android:textSize="20sp"
+            android:textStyle="bold"/>
+            
+    </LinearLayout>
+    
+    <!-- Content Area with Light Cyan Background -->
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#B2DFDB"
+        android:padding="20dp">
+        
+        <!-- Name Header -->
+        <TextView
+            android:id="@+id/tv_name"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/catherine_name"
+            android:textSize="24sp"
+            android:textColor="#00695C"
+            android:textStyle="bold"
+            android:background="#C5E1A5"
+            android:padding="16dp"
+            android:gravity="center"
+            android:layout_marginBottom="20dp"/>
+        
+        <!-- Position -->
+        <TextView
+            android:id="@+id/tv_position"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/catherine_position"
+            android:textSize="16sp"
+            android:textColor="#00695C"
+            android:layout_below="@id/tv_name"
+            android:layout_marginTop="10dp"
+            android:layout_marginLeft="16dp"/>
+        
+        <!-- Email -->
+        <TextView
+            android:id="@+id/tv_email"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/catherine_email"
+            android:textSize="16sp"
+            android:textColor="#00695C"
+            android:layout_below="@id/tv_position"
+            android:layout_marginTop="10dp"
+            android:layout_marginLeft="16dp"/>
+            
+    </RelativeLayout>
+    
+</LinearLayout>
+
